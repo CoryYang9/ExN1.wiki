@@ -1,8 +1,8 @@
-App Runnning POSTGRESL: screenshots of application running ( url /db )
+App Running POSTGRESL: screenshots of application running ( url /db )
 
 ![](https://github.com/CoryYang9/ExN1/blob/main/Screenshot/Postgresql.jpg)
 
-App Runnning MONGODB: screenshots of application running ( url /mongodb )
+App Running MONGODB: screenshots of application running ( url /mongodb )
 
 ![](https://github.com/CoryYang9/ExN1/blob/main/Screenshot/MongoDB.jpg)
 
